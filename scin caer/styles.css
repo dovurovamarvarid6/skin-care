@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+header {
+    background: linear-gradient(180deg, #C5D1AD 33.3%, #E5EAD3 100%);
+
+}
+
+nav {
+    display: flex;
+}
+
+nav .logo {
+    margin-top: 57px;
+    margin-left: 80px;
+}
+
+nav ul {
+    margin-top: 62px;
+    margin-left: 607px;
+}
+
+.nav-link {
+
+    color: #2C5516;
+}
+
+nav ul li a {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    /* leading-trim: NONE; */
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+
+.header_text h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 71px;
+    /* leading-trim: NONE; */
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #93A127;
+
+
+}
+
+.header_text h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 71px;
+    /* leading-trim: NONE; */
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #2C5516;
+
+}
+
+.header_text p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 22px;
+    /* leading-trim: NONE; */
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #93A127;
+
+
+}
+
+
+.header_text {
+    margin-top: 109px;
+    margin-left: 189px;
+}
+
+
+.img_big {
+    margin-left: 189px;
+}
